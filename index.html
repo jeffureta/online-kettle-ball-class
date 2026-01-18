@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Online Kettlebell Class — Sign Up</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/css/materialize.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+  </head>
+  <body>
+    <header>
+      <nav class="white">
+        <div class="nav-wrapper container">
+          <a href="#" class="brand-logo green-text text-darken-2">OKBC</a>
+          <!-- PLACEHOLDER: If a hamburger menu is desired, add a `sidenav-trigger` anchor here that points to the sidenav ID -->
+        </div>
+      </nav>
+      <!-- PLACEHOLDER: Sidenav markup would go directly below the nav if a mobile menu is added -->
+    </header>
+
+    <main class="container">
+      <section id="hero" class="section">
+        <div class="card">
+          <div class="card-content hero-layout">
+            <div class="hero-text">
+              <h2 class="flow-text">Online kettlebell Class</h2>
+              <p class="grey-text text-darken-1">Build strength, mobility, and confidence — from home.</p>
+              <p class="muted">What you'll learn: foundational swings, breathing, progressions for all levels, and scalable workouts.</p>
+            </div>
+
+            <video class="responsive-video" controls playsinline preload="metadata" poster="mockup.svg" aria-label="Promo video for Online kettlebell Class">
+              <source src="online-kettlebell-class-promo-video.mp4" type="video/mp4">
+              Your browser does not support the video tag.
+            </video>
+
+            <div class="hero-action">
+              <a class="btn waves-effect waves-light gradient" href="#signup">Sign-Up</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section">
+        <h3 class="center-align">About the Instructor</h3>
+        <div class="card">
+          <div class="center-align" style="padding-top: 24px;">
+            <!-- Use Materialize's `circle` + `responsive-img` classes for a circular, responsive avatar -->
+            <img src="gym-instructor.png" alt="Jordan Smith" class="circle responsive-img" loading="lazy">
+          </div>
+          <div class="card-content center-align">
+            <p><strong>Jordan Smith — Certified Strength Coach</strong></p>
+            <p>Jordan brings 10+ years of kettlebell coaching experience, specializing in safe progressions, rehab-aware programming, and small-group energy.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="signup" class="section">
+        <h3>Ready to Join?</h3>
+        <div class="card">
+          <div class="card-content">
+            <form id="signup-form">
+              <div class="row">
+                <div class="input-field col s12 m6">
+                  <input id="name" name="name" type="text" required />
+                  <label for="name">Full name</label>
+                </div>
+                <div class="input-field col s12 m6">
+                  <input id="email" name="email" type="email" required />
+                  <label for="email">Email address</label>
+                </div>
+              </div>
+
+              <div class="row">
+                <div class="col s12 m8">
+                  <select id="plan" name="plan">
+                    <option value="monthly">Monthly — $29 / month</option>
+                    <option value="one-time">One-time</option>
+                  </select>
+                </div>
+                <div class="col s12 m4">
+                  <button class="btn waves-effect waves-light gradient" type="submit">Pay / Reserve</button>
+                </div>
+              </div>
+
+              <p class="muted">We store signups in Google Sheets to manage classes.</p>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="page-footer grey lighten-4">
+      <div class="container">
+        <div class="row">
+          <div class="col s12">
+            <span class="grey-text">© 2026 kettlebell Class</span>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/materialize/1.0.0/js/materialize.min.js"></script>
+    <script src="main.js"></script>
+  </body>
+</html>

@@ -1,0 +1,61 @@
+/* Small overrides and layout tweaks to match mockup vibe */
+body { background:#f6f7f9; color:#263238; font-family: 'Helvetica Neue', Arial, sans-serif; }
+.card { border-radius:12px; box-shadow:none; border:1px solid #e0e0e0; }
+.gradient { background: linear-gradient(90deg,#00bcd4,#00796b); }
+.muted { color:#607d8b; }
+.video-placeholder { display:flex; align-items:center; justify-content:center; }
+.avatar-placeholder { width:160px; height:160px; border-radius:50%; background:#cfd8dc; margin:24px; }
+/* Make actual <video> elements responsive and full-width of their container.
+  WHY: Ensure video scales naturally to the container width without fixed heights, preserving aspect ratio. */
+.responsive-video { width:100%; height:auto; aspect-ratio:16/9; border-radius:8px; background:#111; display:block; }
+.play-btn { font-size:48px; opacity:0.9; }
+select { display:block; }
+
+@media (max-width: 600px) {
+  .responsive-video { aspect-ratio:16/9; }
+}
+
+/* Header / Brand logo safety
+   WHY: Ensure the `.brand-logo` text never visually overflows or spills out of the header.
+   Keeps the logo on a single line, truncates with ellipsis if too long, and prevents layout shift. */
+nav .nav-wrapper { overflow: hidden; }
+nav .brand-logo {
+  display: inline-block;
+  max-width: calc(100% - 56px); /* leave space for potential controls on the right */
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  vertical-align: middle;
+}
+
+/* Hero Layout: Vertical stack (Text -> Video -> Button) */
+.hero-layout {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  gap: 24px;
+}
+.hero-layout .responsive-video { max-width: 800px; }
+.hero-text { max-width: 700px; width: 100%; }
+
+/* Instructor profile picture: centered, circular like an Instagram avatar */
+/* Instructor profile picture using Materialize `circle` class
+   WHY: Use framework utility classes for the circular mask and add sizing/border/shadow here. */
+#about .circle {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+  border: 4px solid #fff;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.12);
+}
+
+/* Reduce the top gap above the About section heading
+   WHY: Materialize `.section` adds generous spacing; tighten it for a more compact layout. */
+#about h3.center-align {
+  margin-top: 0.5rem; /* smaller top gap */
+  margin-bottom: 0.75rem;
+}
